@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202b35">
+  <meta name="description" content="PRINCIPAL — Soluções para Eventos. Seu parceiro técnico para eventos presenciais, online e híbridos.">
+  <title>PRINCIPAL | Soluções para Eventos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#202b35;--ink2:#293743;--paper:#f3f1ec;--white:#fff;--muted:#68737a;--line:#deded8;--bronze:#a88968;--sage:#a5aaa5;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{font-size:.72rem;letter-spacing:.19em;text-transform:uppercase;font-weight:700;color:var(--bronze)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.12;letter-spacing:-.04em}h1{font-size:clamp(2.8rem,6.4vw,5.7rem);max-width:850px;margin:20px 0}h2{font-size:clamp(2rem,4vw,3.5rem);margin-bottom:18px}h3{font-size:1.25rem;margin-bottom:10px}.lead{font-size:clamp(1.05rem,1.6vw,1.25rem);color:#dce1e3;max-width:620px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 21px;border-radius:4px;background:var(--bronze);color:#fff;font-weight:700;border:1px solid var(--bronze);transition:.2s}.btn:hover{background:#947553;transform:translateY(-2px)}.btn.outline{background:transparent;border-color:#ffffff70;color:white}.btn.dark{background:var(--ink);border-color:var(--ink)}.topbar{height:84px;display:flex;align-items:center;background:var(--paper)}.nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;flex-direction:column;line-height:1}.brand strong{font:800 1.55rem Manrope,sans-serif;letter-spacing:.12em}.brand small{font-size:.58rem;letter-spacing:.2em;margin-top:7px;color:var(--muted)}.navlinks{display:flex;gap:30px;align-items:center;font-size:.9rem;color:#4f5a60}.navlinks a:hover{color:var(--bronze)}.menu{display:none;border:0;background:none;font-size:1.5rem;color:var(--ink)}
+    .hero{background:var(--ink);color:white;position:relative;overflow:hidden;padding:112px 0 104px}.hero:after{content:'P';position:absolute;right:4%;top:-155px;font:800 36rem/1 Manrope,sans-serif;color:#ffffff08;pointer-events:none}.hero-inner{position:relative;z-index:1}.hero .eyebrow{color:#c6a783}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}.hero-note{margin-top:58px;padding-top:20px;border-top:1px solid #ffffff2b;color:#c5cdd0;font-size:.83rem;display:flex;gap:28px;flex-wrap:wrap}.hero-note span:before{content:'•';color:var(--bronze);margin-right:9px}
+    section{padding:100px 0}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.intro-copy{font-size:1.08rem;color:#58636a;max-width:570px}.intro-aside{border-left:1px solid var(--line);padding:10px 0 10px 32px;color:#59646a}.intro-aside strong{display:block;font:700 1.1rem Manrope,sans-serif;color:var(--ink);margin-bottom:8px}.services{background:#fff}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:46px}.section-head p{max-width:390px;color:var(--muted);margin:0}.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.service{background:#fff;padding:34px;min-height:225px}.service-num{font:700 .75rem Manrope,sans-serif;letter-spacing:.14em;color:var(--bronze);margin-bottom:28px}.service p{color:var(--muted);max-width:440px;margin:0}.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:48px}.why{border-top:1px solid var(--bronze);padding-top:20px}.why b{font:700 1rem Manrope,sans-serif;display:block;margin-bottom:8px}.why p{color:var(--muted);font-size:.93rem;margin:0}.process{background:#e9e8e2}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:48px}.step{border-top:1px solid #c9c8c1;padding-top:20px}.step .num{font:700 2rem Manrope,sans-serif;color:var(--bronze);margin-bottom:22px}.step p{color:var(--muted);margin:0}.cta{background:var(--ink);color:#fff;padding:88px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}.cta h2{max-width:700px;margin-bottom:12px}.cta p{color:#c5cdd0;margin:0}.contact{background:var(--paper)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}.contact-info p{color:var(--muted);max-width:450px}.contact-card{border:1px solid var(--line);padding:30px;background:#fff}.contact-card label{display:block;font-size:.82rem;font-weight:700;margin:15px 0 6px}.contact-card input,.contact-card textarea{width:100%;padding:12px;border:1px solid var(--line);background:#fbfbf9;border-radius:3px;color:var(--ink)}.contact-card textarea{min-height:110px;resize:vertical}.contact-card button{width:100%;margin-top:18px;cursor:pointer}.direct{margin-top:22px;font-weight:700}.direct a{color:#7f6245;text-decoration:underline;text-underline-offset:3px}.footer{background:#18222b;color:#dce1e3;padding:30px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer .brand small{color:#aab3b7}.footer p{font-size:.78rem;color:#aab3b7;margin:0}.wa-float{position:fixed;right:22px;bottom:22px;z-index:5;background:#267b55;color:white;padding:13px 18px;border-radius:40px;box-shadow:0 8px 28px #0003;font-weight:700;font-size:.9rem}.wa-float:hover{background:#1e6848}
+    @media(max-width:800px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);padding:22px 24px 28px;flex-direction:column;align-items:flex-start;box-shadow:0 12px 20px #0001}.navlinks.open{display:flex}.menu{display:block}.topbar{height:72px}.hero{padding:84px 0 72px}.hero:after{font-size:25rem;right:-12%;top:-50px}.intro-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.intro-aside{margin-top:8px}.section-head,.cta-inner{align-items:flex-start;flex-direction:column}.why-grid{grid-template-columns:repeat(2,1fr)}section{padding:76px 0}.steps{gap:24px}.service{padding:26px;min-height:0}}
+    @media(max-width:540px){.wrap{width:min(100% - 36px,var(--max))}.hero{padding:72px 0 60px}.hero-note{gap:12px;flex-direction:column;margin-top:42px}.service-grid{grid-template-columns:1fr}.why-grid,.steps{grid-template-columns:1fr}.why{padding-bottom:8px}.footer-inner{align-items:flex-start;flex-direction:column}.wa-float{right:14px;bottom:14px;padding:11px 15px}}
+
+    /* Direção visual tecnológica e sofisticada — mantendo a identidade PRINCIPAL */
+    .topbar{background:rgba(243,241,236,.96);border-bottom:1px solid #202b3512;position:sticky;top:0;z-index:10;backdrop-filter:blur(14px)}
+    .brand strong{letter-spacing:.16em}.brand small{letter-spacing:.23em}
+    .hero{padding:88px 0 76px;background:radial-gradient(ellipse at 78% 48%,#344653 0%,#202b35 42%,#18222b 100%)}
+    .hero:after{content:'';right:32%;top:-230px;font-size:32rem;color:#ffffff05}
+    .hero-layout{display:grid;grid-template-columns:1.02fr .98fr;gap:54px;align-items:center}
+    .hero-copy{position:relative;z-index:2}.hero h1{font-size:clamp(2.7rem,5.1vw,4.75rem);max-width:720px;letter-spacing:-.055em}
+    .hero .eyebrow{letter-spacing:.2em}.lead{line-height:1.75}
+    .control-visual{position:relative;z-index:1;min-height:410px;padding:20px;border:1px solid #ffffff25;border-radius:8px;background:linear-gradient(145deg,#ffffff12,#ffffff04);box-shadow:0 30px 90px #0003;overflow:hidden}
+    .control-visual:before,.control-visual:after{content:'';position:absolute;border:1px solid #a8896840;border-radius:50%;width:330px;height:330px;right:-100px;top:35px;pointer-events:none}
+    .control-visual:after{width:240px;height:240px;right:-55px;top:80px;border-color:#ffffff20}
+    .visual-top,.visual-bottom{display:flex;justify-content:space-between;gap:12px;color:#b9c2c6;font:600 .62rem Manrope,sans-serif;letter-spacing:.14em;position:relative;z-index:2}
+    .live-dot{color:#c5d4c9}.live-dot:first-letter{color:#a88968}
+    .visual-screen{height:285px;margin:20px 0;position:relative;overflow:hidden;border:1px solid #ffffff25;border-radius:4px;background:linear-gradient(135deg,#273743,#111a21)}
+    .screen-grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(135deg,#000,transparent 90%)}
+    .screen-cross{position:absolute;inset:15% 18%;border:1px solid #a8896850;transform:skewY(-12deg);box-shadow:0 0 0 24px #ffffff05,0 0 0 48px #ffffff03}
+    .screen-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:128px;height:128px;border:1px solid #a88968a8;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#202b35d9;box-shadow:0 0 50px #a8896825}
+    .core-mark{font:700 3rem Manrope,sans-serif;color:#f3f1ec;letter-spacing:.08em}.screen-core small{font:600 .52rem Manrope,sans-serif;letter-spacing:.2em;color:#b9c2c6}
+    .screen-tag{position:absolute;padding:8px 10px;background:#18232bd9;border:1px solid #ffffff25;color:#aeb9bd;font:600 .56rem Manrope,sans-serif;letter-spacing:.12em}.screen-tag b{color:#c6a783;margin-left:8px}.tag-one{left:7%;top:17%}.tag-two{right:7%;top:29%}.tag-three{left:12%;bottom:15%}
+    .visual-bottom{border-top:1px solid #ffffff25;padding-top:15px;font-size:.55rem}.visual-bottom b{color:#c6a783;margin-left:6px}
+    .services{background:#f8f7f3}.service-grid{background:#d9d9d2;border-color:#d9d9d2;gap:1px}.service{position:relative;overflow:hidden;padding:38px;min-height:245px;transition:background .25s}.service:after{content:'';position:absolute;right:-24px;bottom:-54px;width:150px;height:150px;border:1px solid #a8896830;border-radius:50%;box-shadow:0 0 0 18px #a8896808,0 0 0 36px #a8896806}.service:hover{background:#f3f1ec}.service-num{letter-spacing:.2em}.service h3{max-width:360px}.why{border-top-color:#a88968}.process{background:#e9e8e2}.cta{background:linear-gradient(115deg,#18222b,#293946)}
+    .contact-card{box-shadow:0 18px 50px #202b350b;border-color:#e5e3dc}.contact-card input:focus,.contact-card textarea:focus{outline:2px solid #a8896860;border-color:var(--bronze)}
+    .wa-float{background:#202b35;border:1px solid #a88968;color:#f3f1ec}.wa-float:hover{background:#a88968}
+    @media(max-width:900px){.hero-layout{grid-template-columns:1fr;gap:42px}.control-visual{max-width:620px;width:100%;min-height:380px}.hero{padding-top:72px}}
+    @media(max-width:540px){.control-visual{padding:14px;min-height:340px}.visual-screen{height:235px}.visual-bottom{font-size:.48rem}.hero h1{font-size:clamp(2.6rem,12vw,3.6rem)}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="PRINCIPAL - início"><img src="assets/logo4.png" alt="logo"><small>SOLUÇÕES PARA EVENTOS</small></a>
+    <nav class="navlinks" id="navlinks"><a href="#sobre">A PRINCIPAL</a><a href="#solucoes">Soluções</a><a href="#diferenciais">Diferenciais</a><a href="#contato">Contato</a></nav>
+    <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div></header>
+  <main>
+    <section class="hero" id="inicio"><div class="wrap hero-inner hero-layout">
+      <div class="hero-copy">
+        <div class="eyebrow"><strong>Confiabilidade</strong> · <strong>Profissionalismo</strong> · <strong>Praticidade</strong></div>
+        <h1>Seu evento merece uma operação PRINCIPAL.</h1>
+        <p class="lead">Seu parceiro técnico para eventos presenciais, online e híbridos. Cuidamos da operação audiovisual para que organizadores e palestrantes possam se concentrar no que realmente importa: <strong>o evento</strong>.</p>
+        <div class="hero-actions"><a class="btn" href="https://wa.me/5519989301037?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20PRINCIPAL.">Solicite um orçamento <span>↗</span></a><a class="btn outline" href="#solucoes">Conheça as soluções</a></div>
+        <div class="hero-note"><span>Suporte audiovisual presencial</span><span>Transmissões online</span><span>Eventos híbridos</span></div>
+      </div>
+      <div class="control-visual" aria-label="Ilustração abstrata de uma central de operação de eventos">
+        <div class="visual-top"><span>PRINCIPAL / LIVE OPERATIONS</span><span class="live-dot">● EM OPERAÇÃO</span></div>
+        <div class="visual-screen"><div class="screen-grid"></div><div class="screen-cross"></div><div class="screen-core"><span class="core-mark">P.</span><small>EVENT CONTROL</small></div><div class="screen-tag tag-one">AUDIO <b>OK</b></div><div class="screen-tag tag-two">VIDEO <b>OK</b></div><div class="screen-tag tag-three">STREAM <b>READY</b></div></div>
+        <div class="visual-bottom"><span>PLANEJAMENTO <b>01</b></span><span>OPERAÇÃO <b>02</b></span><span>EXPERIÊNCIA <b>03</b></span></div>
+      </div>
+    </div></section>
+    <section id="sobre"><div class="wrap intro-grid">
+      <div><div class="eyebrow">A PRINCIPAL</div><h2>Presença, preparo e precisão nos bastidores.</h2><p class="intro-copy">Um evento bem conduzido depende de muito mais do que bons equipamentos. Depende de pessoas preparadas, processos organizados e atenção ao que acontece em cada momento.</p><p class="intro-copy">A PRINCIPAL atua no suporte técnico e operacional para que empresas e instituições realizem seus eventos com mais segurança e confiança — do alinhamento inicial à operação.</p></div>
+      <div class="intro-aside"><strong>Nosso compromisso</strong>Entender as necessidades de cada evento, organizar a operação e oferecer suporte atento para que tudo aconteça da melhor forma possível.</div>
+    </div></section>
+    <section class="services" id="solucoes"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">O que fazemos</div><h2>Operação preparada para cada formato.</h2></div><p>Suporte especializado de acordo com a estrutura, o formato e as necessidades de cada projeto.</p></div>
+      <div class="service-grid">
+        <article class="service"><div class="service-num">01 / OPERAÇÃO</div><h3>Suporte audiovisual presencial</h3><p>Operação e acompanhamento de apresentações, slides, projeções, palestrantes e recursos audiovisuais durante o evento.</p></article>
+        <article class="service"><div class="service-num">02 / TRANSMISSÃO</div><h3>Operação de transmissões online</h3><p>Suporte operacional para transmissões ao vivo, com acompanhamento das plataformas digitais e dos participantes remotos.</p></article>
+        <article class="service"><div class="service-num">03 / INTEGRAÇÃO</div><h3>Operação de eventos híbridos</h3><p>Acompanhamento da experiência presencial e online, integração de palestrantes remotos e suporte durante a transmissão.</p></article>
+        <article class="service"><div class="service-num">04 / PREPARAÇÃO</div><h3>Planejamento técnico</h3><p>Alinhamentos prévios, testes, organização dos recursos disponíveis e preparação do roteiro operacional.</p></article>
+      </div>
+      <p style="font-size:.82rem;color:#778087;margin:18px 0 0">Os serviços são prestados com os equipamentos disponibilizados pelo cliente ou pelo local do evento. A PRINCIPAL não oferece locação de equipamentos.</p>
+    </div></section>
+    <section id="diferenciais"><div class="wrap">
+      <div class="eyebrow">Por que a PRINCIPAL</div><h2>Tecnologia, método e atenção em cada detalhe.</h2>
+      <div class="why-grid">
+        <div class="why"><b>Planejamento</b><p>Alinhamento prévio para compreender necessidades e antecipar etapas importantes.</p></div>
+        <div class="why"><b>Organização</b><p>Processos e responsabilidades claros para uma operação mais fluida.</p></div>
+        <div class="why"><b>Atenção</b><p>Olhar atento aos detalhes e acompanhamento durante os momentos decisivos.</p></div>
+        <div class="why"><b>Flexibilidade</b><p>Atendimento ajustado ao formato e à dinâmica de cada evento.</p></div>
+      </div>
+    </div></section>
+    <section class="process"><div class="wrap"><div class="eyebrow">Como funciona</div><h2>Um processo claro, do primeiro contato à operação.</h2>
+      <div class="steps">
+        <div class="step"><div class="num">01</div><h3>Entendimento</h3><p>Conversamos sobre o evento, o formato, a estrutura disponível e as necessidades da equipe.</p></div>
+        <div class="step"><div class="num">02</div><h3>Planejamento</h3><p>Alinhamos escopo, responsabilidades, recursos e preparação técnica necessária.</p></div>
+        <div class="step"><div class="num">03</div><h3>Operação</h3><p>Realizamos o suporte combinado, acompanhando a execução com atenção e profissionalismo.</p></div>
+      </div>
+    </div></section>
+    <section class="cta"><div class="wrap cta-inner"><div><div class="eyebrow">Vamos conversar?</div><h2>Conte para nós sobre o seu próximo evento.</h2><p>Entenda como a PRINCIPAL pode apoiar sua operação.</p></div><a class="btn" href="https://wa.me/5519989301037?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20um%20evento.">Fale com a PRINCIPAL ↗</a></div></section>
+    <section class="contact" id="contato"><div class="wrap contact-grid">
+      <div class="contact-info"><div class="eyebrow">Contato</div><h2>Vamos tirar seu projeto do papel?</h2><p>Envie algumas informações sobre o evento. Nossa equipe poderá entender sua necessidade e conversar com você sobre os próximos passos.</p><div class="direct">WhatsApp: <a href="https://wa.me/5519989301037">(19) 98930-1037</a></div><div class="direct">E-mail: <a href="mailto:principal.spe@gmail.com">principal.spe@gmail.com</a></div><p style="font-size:.9rem;margin-top:12px">Atendimento em Campinas e região.</p></div>
+      <form class="contact-card" id="quoteForm"><h3>Solicite um orçamento</h3><label for="name">Seu nome</label><input id="name" name="name" autocomplete="name" placeholder="Como podemos chamar você?" required><label for="company">Empresa ou instituição</label><input id="company" name="company" autocomplete="organization" placeholder="Nome da organização"><label for="event">Conte um pouco sobre o evento</label><textarea id="event" name="event" placeholder="Formato, data prevista, local e tipo de suporte necessário..." required></textarea><button class="btn dark" type="submit">Solicitar orçamento ↗</button><p class="form-note" style="font-size:.78rem;color:#68737a;margin:12px 0 0">Ao solicitar, seu aplicativo de e-mail será aberto com a mensagem pronta para envio.</p></form>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#inicio"><strong>PRINCIPAL</strong><small>SOLUÇÕES PARA EVENTOS</small></a><p>© <span id="year"></span> PRINCIPAL. Todos os direitos reservados.</p></div></footer>
+  <a class="wa-float" href="https://wa.me/5519989301037?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20PRINCIPAL." aria-label="Conversar com a PRINCIPAL pelo WhatsApp">WhatsApp ↗</a>
+  <script>
+    const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('quoteForm').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const subject='Solicitação de orçamento — PRINCIPAL';const body=`Olá! Gostaria de solicitar um orçamento com a PRINCIPAL.\n\nNome: ${d.get('name')}\nEmpresa/instituição: ${d.get('company')||'Não informado'}\nSobre o evento: ${d.get('event')}`;const mailto='mailto:principal.spe@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);window.location.href=mailto;});
+  </script>
+</body>
+</html>
